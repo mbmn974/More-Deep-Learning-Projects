@@ -2,7 +2,7 @@
 
 Ce dossier présente une sélection de notebooks réalisés dans le cadre universitaire.
 
-## Progression technique
+## Projets
 
 | Étape | Notebook | Sujet et compétence principale |
 |---|---|---|
